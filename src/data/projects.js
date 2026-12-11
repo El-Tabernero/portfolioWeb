@@ -22,6 +22,60 @@
 
 export const PROJECTS = [
   {
+    id: 'undticket',
+    title: { es: 'undTicket', en: 'undTicket' },
+    tagline: {
+      es: 'Webapp de entradas para la escena under, en Android y iPhone',
+      en: 'Ticketing web app for the underground scene, on Android and iPhone',
+    },
+    description: {
+      es: [
+        'undTicket es una plataforma de entradas para fechas de bandas de la escena under: cada banda publica su show, define los tipos de entrada y cobra directo, y el público compra desde el navegador.',
+        'Es una webapp pensada para el celular: corre igual en Android y en iPhone, sin instalar nada. Comprás, pagás y mostrás el QR en la puerta desde la pantalla del teléfono.',
+        'La API (Django REST Framework, con JWT y documentación OpenAPI) cubre el catálogo de eventos, las órdenes con reserva temporal, las entradas con QR y el panel del organizador. El pago puede ser gratis, por transferencia con comprobante revisado por la banda, o con MercadoPago.',
+        'El código fuente es privado; el sitio y la API están públicos para poder probarlos.',
+      ],
+      en: [
+        'undTicket is a ticketing platform for underground band shows: each band publishes its gig, sets the ticket types and gets paid directly, and fans buy from the browser.',
+        'It is a web app built for the phone: it runs the same on Android and iPhone, with nothing to install. You buy, pay and show the QR at the door from your screen.',
+        'The API (Django REST Framework, with JWT and OpenAPI docs) covers the event catalogue, orders with temporary reservation, QR tickets and the organiser panel. Payment can be free, bank transfer with a receipt the band approves, or MercadoPago.',
+        'The source code is private; the site and the API are public so you can try them.',
+      ],
+    },
+    type: 'web',
+    status: 'completed',
+    year: 2026,
+    stack: ['Django', 'Django REST Framework', 'JWT', 'MercadoPago', 'JavaScript'],
+    image: 'images/projects/undticket.png',
+    links: {
+      repo: null, // private repo: no public link
+      demo: 'https://undticket-api.onrender.com/',
+      app: null,
+    },
+    highlights: {
+      es: [
+        'Compra en el navegador, sin instalar nada: funciona igual en Android y iPhone',
+        'Entradas con QR listas en el celular para mostrar en la puerta',
+        'Órdenes con reserva temporal y emisión automática al acreditarse el pago',
+        'Pagos: gratis, transferencia con comprobante o MercadoPago',
+        'Panel de banda para publicar eventos, subir imágenes y cancelar fechas',
+        'API REST documentada con OpenAPI y autenticación JWT',
+        'Cobro directo a la banda: undTicket no organiza ni mueve el dinero',
+      ],
+      en: [
+        'Buy in the browser, nothing to install: same experience on Android and iPhone',
+        'QR tickets ready on the phone to show at the door',
+        'Orders with temporary reservation and automatic issue once payment clears',
+        'Payments: free, bank transfer with receipt, or MercadoPago',
+        'Band panel to publish events, upload images and cancel shows',
+        'REST API documented with OpenAPI and JWT authentication',
+        'Bands get paid directly: undTicket neither organises nor moves the money',
+      ],
+    },
+    featured: true,
+  },
+
+  {
     id: 'stocksys',
     title: { es: 'StockSys', en: 'StockSys' },
     tagline: {
