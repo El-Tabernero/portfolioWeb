@@ -126,6 +126,58 @@ export const PROJECTS = [
   },
 
   {
+    id: 'stocksys-mobile',
+    title: { es: 'StockSys Mobile', en: 'StockSys Mobile' },
+    tagline: {
+      es: 'Versión mobile de la base de datos multiuso: stock y turnos',
+      en: 'Mobile version of the multi-purpose database: stock and appointments',
+    },
+    description: {
+      es: [
+        'La versión mobile de StockSys lleva el sistema al celular como webapp: se abre desde el navegador y se puede instalar en la pantalla de inicio, así que funciona en Android y iPhone sin pasar por una tienda de apps.',
+        'StockSys es, ante todo, una base de datos multiuso. Hoy se usa de dos maneras: para llevar el stock y los movimientos de un negocio, y como gestor de turnos para negocios que trabajan con agenda.',
+        'Cada negocio configura sus propios datos, categorías y horarios, y el mismo sistema se adapta al rubro sin tocar el código. Incluye panel con métricas, historial de movimientos e informes en PDF.',
+        'Comparte la API y el modelo de datos con la versión de escritorio, con una interfaz pensada para pantallas chicas y para el uso diario desde el celular.',
+      ],
+      en: [
+        'The mobile version of StockSys brings the system to the phone as a web app: it opens in the browser and can be installed on the home screen, so it works on Android and iPhone without going through an app store.',
+        'StockSys is, above all, a multi-purpose database. Today it is used in two ways: to track a business stock and movements, and as an appointment manager for businesses that work on a schedule.',
+        'Each business configures its own data, categories and hours, and the same system adapts to the trade without touching the code. It includes a metrics dashboard, movement history and PDF reports.',
+        'It shares the API and data model with the desktop version, with an interface built for small screens and daily use from the phone.',
+      ],
+    },
+    type: 'web',
+    status: 'completed',
+    year: 2025,
+    stack: ['React', 'Vite', 'PWA', 'JavaScript'],
+    image: 'images/projects/stocksys-mobile.png',
+    links: {
+      repo: null,
+      demo: 'https://stocksys-lt.vercel.app/login',
+      app: 'https://stocksys-lt.vercel.app/login',
+    },
+    highlights: {
+      es: [
+        'Webapp mobile: se abre en el navegador y se instala en la pantalla de inicio (Android y iPhone)',
+        'Base de datos multiuso: el mismo sistema sirve para stock y para turnos',
+        'Gestor de turnos para negocios que trabajan con agenda',
+        'Control de stock con categorías, atributos y movimientos',
+        'Datos y horarios configurables por negocio, sin tocar código',
+        'Panel con métricas e informes en PDF',
+      ],
+      en: [
+        'Mobile web app: opens in the browser and installs to the home screen (Android and iPhone)',
+        'Multi-purpose database: the same system works for stock and for appointments',
+        'Appointment manager for businesses that run on a schedule',
+        'Stock control with categories, attributes and movements',
+        'Per-business data and hours, configurable without touching code',
+        'Metrics dashboard and PDF reports',
+      ],
+    },
+    featured: true,
+  },
+
+  {
     id: 'carrete',
     title: { es: 'Carrete', en: 'Carrete' },
     tagline: {
